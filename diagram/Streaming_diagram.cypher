@@ -1,0 +1,2 @@
+MERGE (:User {userId: "", name: ""})-[:WATCHED {rating: ""}]->(n1:Series {seriesId: "", title: "", releaseYear: "", type: ""})-[:IN_GENRE]->(:Genre {name: ""})
+MERGE (:Director {directorId: "", name: ""})-[:DIRECTED]->(n1)<-[:ACTED_IN]-(:Actor {actorId: "", name: ""})
